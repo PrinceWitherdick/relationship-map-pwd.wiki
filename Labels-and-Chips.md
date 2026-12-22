@@ -2,7 +2,7 @@
 
 Under each name there's room for a short **label**, such as *Iron Knight* or *Deceased*, and a row of small coloured **chips**, such as *Noble* or *Outcast*.
 
-<!-- Screenshot needed: a portrait with a two-line label and two chips under its name, and its label bar open. -->
+![The label bar open for Queen Ysolde: Queen of the Vale typed in the box, Italicize ticked, her Noble chip with Add chip beside it, the Above, Below, Left and Right choices with Below picked, and Save](images/labels-chips.webp)
 
 ## Giving someone a label
 

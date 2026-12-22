@@ -8,13 +8,11 @@ Each portrait on a map is an actor from your world, shown with its picture and n
 
 **Or press Add someone** under the map. Tick everyone who should go on, and press **Add**. They're all seated in one go.
 
-![The Who goes on the map? window, with a Find someone box, Select all, and Bram the Fence, Haskel and Oona listed with tick boxes](images/add-someone.webp)
+![The Who goes on the map? window, with a Find someone box, Select all, and Bram the Fence, Haskel and Oona listed with tick boxes, and New person at the left of the footer](images/add-someone.webp)
 
 - The list leaves out anyone already on this map, and anyone you can't see in the **Actors** sidebar, so a player is never offered an actor the GM is keeping hidden.
 - Type in **Find someone** to narrow the list by name. **Select all** ticks everything the list is showing.
 - When the world has more than one kind of actor, the window splits them into lists, with player characters first. A player character says who plays it.
-
-<!-- Screenshot needed: add-someone.webp predates 1.3.3. Retake it with New person at the left of the window's footer. -->
 
 A person can stand on several maps at once, in a different place on each.
 
@@ -34,7 +32,7 @@ The types you see come from your game system.
 
 Rest the pointer on a portrait to see who they are: their name, their label, and their chips, including any hidden behind **+N**. That person's lines light up too. See [Lines](Lines#seeing-one-persons-web).
 
-<!-- Screenshot needed: person-tip.webp shows the tooltip from before 1.3.3, with its list of instructions. Retake it with the new tooltip (name, label, chips). -->
+![Resting on Corvin: his link handle shows, his lines light up, and his tooltip reads Corvin, In debt, Spy](images/person-tip.webp)
 
 | To | Do this |
 |---|---|

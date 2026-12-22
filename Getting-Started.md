@@ -51,8 +51,6 @@ A new map starts out as the GM's own. When it's ready, the GM presses the **eye*
 - **Bottom left:** the **Names** dial, **Hide labels**, and the **Words**, **Lines** and **Arrowheads** dials. See [Viewing options](Viewing-Options).
 - **Bottom right:** undo, redo, **Group**, **Draw lines**, **Arrange** (see [Arrange](Arrange)) and **Add someone**.
 
-<!-- Screenshot needed: hero.webp predates 1.3.0. Retake it with labels and chips on some people, the four dials, Arrange in the footer, and the three new title-bar buttons. -->
-
 ## Next
 
 - Give people a label or a chip under their name: [Labels and chips](Labels-and-Chips).

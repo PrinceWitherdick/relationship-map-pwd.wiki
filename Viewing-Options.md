@@ -6,9 +6,7 @@ Everything on this page changes how maps look **on your screen only**. Nobody el
 
 The controls at the bottom left of the map window, from left to right:
 
-![Hide labels, then three dials each showing 100%: one for lines, one for arrowheads and one for words](images/view-dials.webp)
-
-<!-- Screenshot needed: view-dials.webp shows the three dials from before 1.3.0. Retake it with Names, Hide labels, Words, Lines and Arrowheads. -->
+![The Names dial, a thin rule, Hide labels, then the Words, Lines and Arrowheads dials, each showing 100%](images/view-dials.webp)
 
 | Control | What it does |
 |---|---|

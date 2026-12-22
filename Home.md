@@ -4,7 +4,7 @@ A shared board of who knows whom, for [Foundry Virtual Tabletop](https://foundry
 
 It works with any game system, on Foundry v13 and v14.
 
-![A relationship map called The Court: twelve portraits joined by coloured, captioned lines, a box named The council round four of them and a dashed oval named The Watch round two more, with map tabs along the top and the tools along the bottom](images/hero.webp)
+![A relationship map called The Court: twelve portraits joined by coloured, captioned lines, some with a label and chips under their names, a box named The council round four of them and a dashed oval named The Watch round two more, with map tabs along the top and the tools along the bottom](images/hero.webp)
 
 ## Start here
 
@@ -43,6 +43,6 @@ It works with any game system, on Foundry v13 and v14.
 
 | | |
 |---|---|
-| ![A line selected, with its bar showing the colour Crimson, the four directions, a dashed stroke and a caption size of 16](images/line-editor.webp) | **Lines that say something.** Click a line to write on it and choose its colour, which way it reads, whether it is solid, dashed or dotted, and how big its words are. See [Lines](Lines). |
+| ![A line selected, with its bar showing its words in a box at the top, then the colour Crimson, the four directions, a dashed stroke and a caption size of 16](images/line-editor.webp) | **Lines that say something.** Click a line to write on it and choose its colour, which way it reads, whether it is solid, dashed or dotted, and how big its words are. See [Lines](Lines). |
 | ![The council group selected, with corner handles and a bar for its name, colour, shape and outline](images/group-selected.webp) | **Named groups.** Draw a box or an oval round some people and name it. The outline follows its members. See [Groups](Groups). |
 | ![Resting on Lord Marren lights up his four lines and dims everything else](images/web-highlight.webp) | **Rest on a face** to light up that person's whole web. See [Lines](Lines#seeing-one-persons-web). |

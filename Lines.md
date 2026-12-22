@@ -28,9 +28,7 @@ Click a line, or the words on it. A bar appears over the map with a box at the t
 
 The box grows with a long caption, up to the width of the window, and a line break pasted into it becomes a space. The bar stays where it opened while you type, and moves with the line if someone across the table drags one of its two people.
 
-![The old rivals line selected, with its bar above it](images/line-editor.webp)
-
-<!-- Screenshot needed: line-editor.webp predates 1.3.1. Retake it with the caption box at the top of the bar. -->
+![The old rivals line selected: its bar has old rivals typed in the box at the top, and under it Crimson, the four directions with both ways picked, a dashed stroke, a size of 16 and the bin](images/line-editor.webp)
 
 Under the box, from left to right:
 

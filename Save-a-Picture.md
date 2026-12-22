@@ -2,7 +2,7 @@
 
 **Save picture** on the map window's title bar saves the map you're on as a PNG image, to post in a chat or a campaign wiki. Anyone who can see a map can save a picture of it, including players who can only look at it. It works from a minimised or popped-out window too.
 
-<!-- Screenshot needed: the Crop the picture window, with the crop box drawn round part of a map. -->
+![The Crop the picture window: the whole map with a crop box drawn in from its left, right and bottom edges, the size 2237 × 2617 pixels under it, Whole picture, and Save picture and Cancel](images/save-picture.webp)
 
 ## What's in the picture
 

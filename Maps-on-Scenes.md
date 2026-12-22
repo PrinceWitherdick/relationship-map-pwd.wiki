@@ -4,7 +4,7 @@ A map can be drawn on a Scene of its own, on the canvas itself, under the tokens
 
 It's the same map, not a copy. Anything changed in the window shows on the Scene at once, for everyone, and the other way round.
 
-<!-- Screenshot needed: a map's Scene, with the Relationship map controls picked, the strip of map names across the top, and a token standing beside a portrait. -->
+![The Court drawn on a Scene of its own: the Relationship map controls picked on the left with the hand, Draw lines, Group, Arrange, Map tools and Grow Scene to fit, the collection's maps named across the top, and a token on the canvas beside the map](images/map-scene.webp)
 
 ## Putting a map on a Scene
 
@@ -60,7 +60,7 @@ The toolbox in the map's Scene controls opens **Map tools**, a small window with
 - For anyone who can change the map: the hand, **Draw lines**, **Group**, **Arrange**, **Undo** and **Redo**, and **Add someone** (with **New person**).
 - **Open map**, on its title bar, opens the map's window.
 
-<!-- Screenshot needed: the Map tools window. -->
+![The Map tools window: Names, Hide labels, Words, Lines and Arrowheads under How it is drawn, for you; Move, Draw lines, Group, Arrange and Grow Scene to fit under Change the board; undo, redo and Add someone at the foot; Open map on its title bar](images/map-tools.webp)
 
 ## Grow Scene to fit
 

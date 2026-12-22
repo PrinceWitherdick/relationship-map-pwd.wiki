@@ -36,8 +36,6 @@ The two arrow buttons under the map take back your last change on this map, and 
 
 ![The bottom-right buttons: undo, redo, Group, Draw lines, Arrange and Add someone](images/bottom-bar.webp)
 
-<!-- Screenshot needed: bottom-bar.webp shows the footer from before 1.3.3, with New person and without Arrange. Retake it. -->
-
 On a map's Scene, Undo and Redo are in **Map tools**, and **Ctrl+Z** and **Ctrl+Shift+Z** work on the canvas too. See [Maps on Scenes](Maps-on-Scenes).
 
 | | Button | Keys |

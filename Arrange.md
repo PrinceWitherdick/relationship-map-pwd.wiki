@@ -2,7 +2,7 @@
 
 **Arrange** lays a map out for you. The lines pull the people they join together, while everyone pushes everyone else away, until the map settles. It works the way a graph view in a notes app lays itself out.
 
-<!-- Screenshot needed: a map mid-Arrange, with the Arrange bar (Pull dial, Put back, Keep) over it. -->
+![The Court laid out by Arrange: the people pulled together by their lines, and the Arrange bar at the top right with the Pull dial at 100%, Put back and Keep](images/arrange.webp)
 
 ## Using it
 
