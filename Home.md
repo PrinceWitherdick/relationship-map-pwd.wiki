@@ -17,10 +17,20 @@ It works with any game system, on Foundry v13 and v14.
 |---|---|
 | [Collections and maps](Collections-and-Maps) | Collections, the map tabs, hiding a map from the players, renaming, reordering and deleting |
 | [People](People) | Putting people on a map, making a new actor, opening sheets, taking people off |
+| [Labels and chips](Labels-and-Chips) | A label under someone's name, coloured tag chips with icons of your own, the Dead chip |
 | [Lines](Lines) | Drawing lines, writing on them, colours, direction, dashes, caption size |
 | [Selecting and moving](Selecting-and-Moving) | Moving people, selecting several, panning and zooming, undo and redo |
 | [Groups](Groups) | Named boxes and ovals round some people, and resizing them |
-| [Viewing options](Viewing-Options) | The weight dials, hiding captions, high contrast, light and dark |
+| [Arrange](Arrange) | Letting the lines lay the map out, and keeping the layout |
+| [Viewing options](Viewing-Options) | The four dials, hiding captions, high contrast, light and dark |
+
+## Beyond the window
+
+| Page | What it covers |
+|---|---|
+| [Maps on Scenes](Maps-on-Scenes) | Drawing a map on a Scene of its own, working on it there, and Map tools |
+| [Save a picture](Save-a-Picture) | Saving a map as a PNG, and cropping it |
+| [Pop out](Pop-Out) | Moving the map into a browser window of its own (Foundry v14) |
 
 ## Reference
 

@@ -51,4 +51,10 @@ Making a new collection needs the **Trusted Player** role or higher. See [Who ca
 
 Each collection is an ordinary journal entry, usually filed in a folder called **Relationship Maps**. The module keeps these entries out of the Journal sidebar list so they don't clutter it. Use the **Relationship Maps** button at the top of the Journal sidebar to get to them.
 
-Map windows you leave open come back after a reload, on the map you were looking at. You can turn this off in [Settings](Settings).
+Map windows you leave open come back after a reload, on the map you were looking at, zoomed and panned where you had it. You can turn this off in [Settings](Settings).
+
+## Other ways to show a map
+
+- **Show on a Scene** draws the map on a Scene of its own, for the whole table. See [Maps on Scenes](Maps-on-Scenes).
+- **Save picture** saves it as a PNG. See [Save a picture](Save-a-Picture).
+- **Pop out** (Foundry v14) moves it into a browser window of its own. See [Pop out](Pop-Out).

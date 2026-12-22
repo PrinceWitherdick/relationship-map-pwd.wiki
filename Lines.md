@@ -24,11 +24,15 @@ The next line drawn in a collection starts out in the pen last used there: the s
 
 ## Writing on a line and styling it
 
-Click a line, or the words on it. A bar appears over the map, and you can start typing straight away: the words appear on the line as you type. Press **Enter** to keep them. **Escape** closes the bar and throws away words you haven't kept.
+Click a line, or the words on it. A bar appears over the map with a box at the top, showing *Type what this line says*. You can start typing straight away: the words appear on the line as you type. Press **Enter** to keep them. **Escape** closes the bar and throws away words you haven't kept.
+
+The box grows with a long caption, up to the width of the window, and a line break pasted into it becomes a space. The bar stays where it opened while you type, and moves with the line if someone across the table drags one of its two people.
 
 ![The old rivals line selected, with its bar above it](images/line-editor.webp)
 
-The bar, from left to right:
+<!-- Screenshot needed: line-editor.webp predates 1.3.1. Retake it with the caption box at the top of the bar. -->
+
+Under the box, from left to right:
 
 | Control | What it sets |
 |---|---|
@@ -62,6 +66,9 @@ Rest the pointer on a portrait. That person's lines and their words light up, an
 ## Busy maps
 
 - The map keeps the words on lines clear of the faces and of each other.
-- Several lines between the same two people curve apart so each can be read.
+- Several lines between the same two people curve apart so each can be read, including two drawn in opposite directions.
+- Faces, names, labels and chips are drawn over the words on lines, so a caption running past someone never covers who they are.
+- Where a caption is cut short, resting on it shows it whole.
 - **Hide labels** under the map hides all the words on the lines. Clicking a line still shows its words. See [Viewing options](Viewing-Options).
 - The **Words**, **Lines** and **Arrowheads** dials make each heavier or lighter on your screen only.
+- [Arrange](Arrange) can lay a tangled map out again by its lines.

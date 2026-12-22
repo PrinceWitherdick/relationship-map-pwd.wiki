@@ -27,7 +27,7 @@ You have two ways:
 - Drag actors from the **Actors** sidebar onto the map.
 - Press **Add someone** under the map, tick everyone you want, and press **Add**.
 
-To make a brand-new actor and put them straight on the map, press **New person**. See [People](People).
+To make a brand-new actor and put them straight on the map, press **Add someone**, then **New person** at the left of its footer. See [People](People).
 
 ## 4. Draw lines between them
 
@@ -45,8 +45,16 @@ A new map starts out as the GM's own. When it's ready, the GM presses the **eye*
 
 ![The whole map window, labelled below](images/hero.webp)
 
-- **Title bar:** **Collections** switches to another collection or makes a new one. **Rename collection**, **Delete collection** and **Close** follow it.
+- **Title bar:** **Collections** switches to another collection or makes a new one. **Rename collection** and **Delete collection** follow it. Then, before **Close**: **Show on a Scene** (see [Maps on Scenes](Maps-on-Scenes)), **Save picture** (see [Save a picture](Save-a-Picture)) and, on Foundry v14, **Pop out** (see [Pop out](Pop-Out)).
 - **Map tabs:** one tab per map in this collection. **+** adds a map. At the right: the eye (hide or show, GM only), the pencil (rename) and the bin (delete).
 - **The map:** drag open paper to pan, and use the mouse wheel to zoom.
-- **Bottom left:** **Hide labels** and the three weight dials. See [Viewing options](Viewing-Options).
-- **Bottom right:** undo, redo, **Group**, **Draw lines**, **New person** and **Add someone**.
+- **Bottom left:** the **Names** dial, **Hide labels**, and the **Words**, **Lines** and **Arrowheads** dials. See [Viewing options](Viewing-Options).
+- **Bottom right:** undo, redo, **Group**, **Draw lines**, **Arrange** (see [Arrange](Arrange)) and **Add someone**.
+
+<!-- Screenshot needed: hero.webp predates 1.3.0. Retake it with labels and chips on some people, the four dials, Arrange in the footer, and the three new title-bar buttons. -->
+
+## Next
+
+- Give people a label or a chip under their name: [Labels and chips](Labels-and-Chips).
+- Let the lines lay the map out: [Arrange](Arrange).
+- Put the map on a Scene for the whole table: [Maps on Scenes](Maps-on-Scenes).

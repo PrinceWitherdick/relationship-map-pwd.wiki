@@ -34,13 +34,20 @@ With people selected, you can also press **Group** to put them in a new group at
 
 The two arrow buttons under the map take back your last change on this map, and do it again.
 
-![The bottom-right buttons: undo, redo, Group, Draw lines, New person and Add someone](images/bottom-bar.webp)
+![The bottom-right buttons: undo, redo, Group, Draw lines, Arrange and Add someone](images/bottom-bar.webp)
+
+<!-- Screenshot needed: bottom-bar.webp shows the footer from before 1.3.3, with New person and without Arrange. Retake it. -->
+
+On a map's Scene, Undo and Redo are in **Map tools**, and **Ctrl+Z** and **Ctrl+Shift+Z** work on the canvas too. See [Maps on Scenes](Maps-on-Scenes).
 
 | | Button | Keys |
 |---|---|---|
 | Undo | Curved arrow pointing left | **Ctrl+Z** |
 | Redo | Curved arrow pointing right | **Ctrl+Shift+Z** |
 
-Undo only ever takes back **your own** changes, never anybody else's at the table. Each map keeps its own history. Rest on the buttons to see what they'll undo or redo.
+Undo only ever takes back **your own** changes, never anybody else's at the table. Each map keeps one history, shared by every window you have open on it and by its Scene. Rest on the buttons to see what they'll undo or redo.
 
-Undo covers moving people, adding and taking people off, drawing, changing and deleting lines, moving words along a line, and drawing, changing, resizing and deleting groups.
+Undo covers moving people, adding and taking people off, drawing, changing and deleting lines, moving words along a line, drawing, changing, resizing and deleting groups, labels and chips, and a layout kept with [Arrange](Arrange). Undoing a removal puts the person back in their groups.
+
+- A change still being saved finishes before an undo runs. Words half typed into a bar, in any window open on the map, are saved first too, so an undo always takes back the change you meant.
+- While Arrange is on, Undo and Redo wait until you press **Put back** or **Keep**.

@@ -15,6 +15,8 @@ The new group's bar opens with its name box ready, so you can type the name stra
 
 ## Changing a group
 
+Rest the pointer on a group's name to see who is in it.
+
 Click a group's name, or its outline. The group is selected: its bar opens above it, and handles appear at its four corners.
 
 ![The council selected: corner handles at its four corners, and its bar above showing the name The council, eight colours with ochre chosen, a +, box and oval shapes, solid and dashed outlines, and a bin](images/group-selected.webp)

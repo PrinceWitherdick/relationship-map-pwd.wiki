@@ -2,20 +2,29 @@
 
 Everything on this page changes how maps look **on your screen only**. Nobody else's window changes, and nothing on the map itself is altered.
 
-## Hide labels and the weight dials
+## The dials and Hide labels
 
-The controls at the bottom left of the map window:
+The controls at the bottom left of the map window, from left to right:
 
 ![Hide labels, then three dials each showing 100%: one for lines, one for arrowheads and one for words](images/view-dials.webp)
 
+<!-- Screenshot needed: view-dials.webp shows the three dials from before 1.3.0. Retake it with Names, Hide labels, Words, Lines and Arrowheads. -->
+
 | Control | What it does |
 |---|---|
+| **Names** dial | How big each person's name and the label under it are set. Chips and group outlines keep their size. |
 | **Hide labels** | Hides the words on the lines so a crowded map is easier to read. Clicking a line still shows its words. |
-| Lines dial (slanted stroke) | How thick the lines are drawn. Dashed and dotted lines open up to match, so they still read as dashed or dotted at any weight. |
-| Arrowheads dial (triangle) | How big the arrowheads are drawn. |
-| Words dial (A) | How big the words on the lines are set. Lines given a size of their own grow by the same share, so the loud ones stay louder than the quiet ones. |
+| **Words** dial | How big the words on the lines are set. Lines given a size of their own grow by the same share, so the loud ones stay louder than the quiet ones. |
+| **Lines** dial | How thick the lines are drawn. Dashed and dotted lines open up to match, so they still read as dashed or dotted at any weight. |
+| **Arrowheads** dial | How big the arrowheads are drawn. |
+
+A thin rule after the Names dial sets it apart: it's about the people, and everything after it is about the lines.
 
 Press **−** or **+** to make each one lighter or heavier. Click the percentage to put it back to 100%. The dials apply to every map you open.
+
+On a map's Scene, the same dials and **Hide labels** are in **Map tools**. A dial turned there redraws the Scene and any open map window at once, and the other way round. See [Maps on Scenes](Maps-on-Scenes#map-tools).
+
+The dials also shape a picture you save. See [Save a picture](Save-a-Picture).
 
 ## High contrast
 
@@ -31,6 +40,6 @@ Turn it on in **Game Settings → Configure Settings → Relationship Map - by P
 
 ## Light and dark
 
-The map window follows Foundry's own light or dark choice for application windows: the **Applications** colour scheme in Foundry's core interface settings. Change it there and open map windows switch straight away.
+The map window follows Foundry's own light or dark choice for application windows: the **Applications** colour scheme in Foundry's core interface settings. Change it there and open map windows switch straight away. A map's Scene is drawn in the same theme.
 
 ![The same map in the dark theme: dark paper, light words and the same coloured lines](images/dark-theme.webp)
